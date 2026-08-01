@@ -8,6 +8,12 @@ class Settings(BaseSettings):
     APP_ENV: Literal["development", "production", "testing"] = "development"
     API_V1_STR: str = "/api/v1"
 
+    # CORS
+    CORS_ORIGINS: str = Field(
+        default="http://localhost:5173,http://localhost:3000,http://127.0.0.1:5173,http://127.0.0.1:3000"
+    )
+    CORS_ORIGIN_REGEX: str | None = Field(default=r"https://.*\.vercel\.app")
+
     # Database
     DATABASE_URL: str = Field(
         default="mysql+aiomysql://root:harsh@localhost:3306/crm_insight_db"
@@ -17,6 +23,7 @@ class Settings(BaseSettings):
     )
 
     # Redis
+    REDIS_URL: str | None = Field(default=None)
     REDIS_HOST: str = "localhost"
     REDIS_PORT: int = 6379
 
