@@ -252,43 +252,6 @@ http://localhost:5173
 
 ---
 
-# 📸 Screenshots
-
-## Login
-
-> Add Screenshot Here
-
----
-
-## Dashboard
-
-> Add Screenshot Here
-
----
-
-## Customer Management
-
-> Add Screenshot Here
-
----
-
-## Sales Pipeline
-
-> Add Screenshot Here
-
----
-
-## Analytics Dashboard
-
-> Add Screenshot Here
-
----
-
-## AI Copilot
-
-> Add Screenshot Here
-
----
 
 # 🔮 Future Enhancements
 
